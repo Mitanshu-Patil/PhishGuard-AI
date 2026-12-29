@@ -1,0 +1,42 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Datasets and local tracking
+data/
+mlruns/
+mlflow.db
+*.db
+logs/
+*.log
+
+# Frontend dependencies and build output
+node_modules/
+dist/
+frontend/dist/
+
+# Editor and operating system files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Other local model copies
+saved_models/
+
+# Experimental model files (keep only final_url_pipeline.pkl)
+artifact/**/*.csv
+artifact/**/*.pkl
+!artifact/url_model_trainer/final_url_pipeline.pkl
+
+# Generated training artifacts
+artifact/**/*.npy
+artifact/**/validation_report.yaml
+artifact/**/evaluation_report.yaml
